@@ -1,0 +1,1 @@
+data\blockhighlighter\tags\blocks\blocks.json
