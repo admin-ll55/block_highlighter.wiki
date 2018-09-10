@@ -1,4 +1,4 @@
-### First, open the following file:<br>
+### First, open a set's configuration file:<br>
 <blockquote>data\blockhighlighter\tags\blocks\s<code>0-8</code>\blocks.json</blockquote>
 <code>e.g.: "data\blockhighlighter\tags\blocks\s0\blocks.json"</code>
 
