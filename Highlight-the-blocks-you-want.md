@@ -7,7 +7,7 @@
 "minecraft:trapped_chest",<br>
 "minecraft:ender_chest"</blockquote>
 
-### All you need to do is edit those values to the blocks you want like this:
+### All you need to do is modify those values to the blocks you want like this:
 <blockquote>"minecraft:diamond_ore",<br>
 "#blockhighlighter:s4/blocks"</blockquote>
 <code>In addition, you can do "multi-casting". Just don't do "self referencing".</code>
