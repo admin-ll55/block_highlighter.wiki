@@ -1,6 +1,6 @@
 ### First, place the <code>[Z]Block Highlighter</code> folder to the <code>datapacks</code> folder.
 
-### Then get the highlighters by either
+### Then get the highlighters by
 
 1. Renaming a stick to "Block Highlighter Set <code>0-8</code>";
 > e.g. "Block Highlighter Set 5"
