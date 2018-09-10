@@ -1,6 +1,6 @@
 ### First, open a set's configuration file:<br>
 <blockquote>data\blockhighlighter\tags\blocks\s<code>0-8</code>\blocks.json</blockquote>
-<code>e.g.: "data\blockhighlighter\tags\blocks\s0\blocks.json"</code>
+<code>e.g.: "data\blockhighlighter\tags\blocks\s8\blocks.json"</code>
 
 ### Then, you will see the block names inside the "values" array:
 <blockquote>"minecraft:chest",<br>
