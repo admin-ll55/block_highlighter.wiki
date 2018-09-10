@@ -1,5 +1,5 @@
 ### First, open the following file:<br>
-<blockquote>data\blockhighlighter\tags\blocks\s<0-8>\blocks.json</blockquote>
+<blockquote>data\blockhighlighter\tags\blocks\s<code>0-8</code>\blocks.json</blockquote>
 <code>e.g.: "data\blockhighlighter\tags\blocks\s0\blocks.json"</code>
 
 ### Then, you will see the block names inside the "values" array:
