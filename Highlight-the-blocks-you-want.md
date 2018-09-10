@@ -8,4 +8,5 @@
 "minecraft:ender_chest"</blockquote>
 
 ### All you need to do is edit those values to the blocks you want like this:
-<blockquote>"minecraft:diamond_ore"</blockquote>
+<blockquote>"minecraft:diamond_ore",<br>
+"#blockhighlighter:s0/blocks"</blockquote>
