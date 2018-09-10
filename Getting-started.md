@@ -4,3 +4,6 @@
 OR
 
 > /function blockhighlighter:z
+
+Target blocks in each set can be customized via the corresponding configuration file.<br>
+(e.g. Configuration file for "Set 4" is "data\blockhighlighter\tags\blocks\s4\blocks.json".)
