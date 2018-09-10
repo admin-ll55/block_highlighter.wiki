@@ -1,6 +1,6 @@
 ### First, open the following file:<br>
-<blockquote>data\blockhighlighter\tags\blocks\s<0-8>\blocks.json<br>
-(e.g. "data\blockhighlighter\tags\blocks\s0\blocks.json")</blockquote>
+<blockquote>data\blockhighlighter\tags\blocks\s<0-8>\blocks.json</blockquote>
+<code>e.g.: "data\blockhighlighter\tags\blocks\s0\blocks.json"</code>
 
 ### Then, you will see the block names inside the "values" array:
 <blockquote>"minecraft:chest",<br>
@@ -9,4 +9,5 @@
 
 ### All you need to do is edit those values to the blocks you want like this:
 <blockquote>"minecraft:diamond_ore",<br>
-"#blockhighlighter:s0/blocks"</blockquote>
+"#blockhighlighter:s4/blocks"</blockquote>
+<code>In addition, you can do "multi-casting". Just don't do "self referencing".</code>
