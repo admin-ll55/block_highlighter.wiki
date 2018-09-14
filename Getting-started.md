@@ -1,4 +1,4 @@
-### First, place the <code>[Z]Block Highlighter</code> folder to the <code>datapacks</code> folder.
+### First, place the <code>[Z]Block Highlighter</code> folder under the <code>datapacks</code> folder.
 
 ### Then get the highlighters by
 
